@@ -287,10 +287,10 @@ ${nav('/')}
 
   <div class="hero-right">
     <div class="hero-portrait-wrap">
-      <div class="hero-portrait-frame"></div>
-      <div class="hero-portrait">
-        <div class="hero-portrait-placeholder">Portrait of Beulah Etuk</div>
+      <div class="hero-portrait-frame">
+        <img src="https://res.cloudinary.com/ddl2pf4qh/image/upload/v1781897357/Beulah-Website_xyjlxw.jpg"/>
       </div>
+      
       <div class="portrait-label">Pharmacist · Researcher · Speaker</div>
     </div>
   </div>
